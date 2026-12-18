@@ -1,0 +1,5 @@
+model,split,clips,wer_percent
+baseline whisper-small.en,validation,857,17.42
+baseline whisper-small.en,test,1019,16.46
+fine-tuned whisper-small.en,validation,857,8.83
+fine-tuned whisper-small.en,test,1019,9.22
