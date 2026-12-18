@@ -1,0 +1,338 @@
+[
+  {
+    "speaker": "Speaker 1",
+    "start": 0.01,
+    "end": 11.749146341463415,
+    "text": "English conversation between two",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 11.749146341463415,
+    "end": 17.845,
+    "text": "friends Hey James how are you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 18.48,
+    "end": 22.115,
+    "text": "Oh my God Emma I am good how are you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 22.83,
+    "end": 25.744999999999997,
+    "text": "Hey James how are you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 26.47,
+    "end": 29.794999999999998,
+    "text": "Oh my God Emma I am good how are you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 30.49,
+    "end": 32.155,
+    "text": "I am amazing",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 33.37,
+    "end": 37.265,
+    "text": "Great Take the seat This seat is empty",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 37.82,
+    "end": 39.095,
+    "text": "I am amazing",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 40.21,
+    "end": 43.785,
+    "text": "Great Take the seat This seat is empty",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 44.71,
+    "end": 46.617704918032786,
+    "text": "Long time now see",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 46.617704918032786,
+    "end": 51.175,
+    "text": "Yeah been busy with college what about you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 52.24,
+    "end": 54.225,
+    "text": "Long time now see",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 55.21,
+    "end": 58.684999999999995,
+    "text": "Yeah Been busy with college What about you",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 59.38,
+    "end": 64.105,
+    "text": "Same I have been busy with college too What are you doing now",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 65.24,
+    "end": 69.2195945945946,
+    "text": "I just finished my graduation what are you doing",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 69.2195945945946,
+    "end": 74.25500000000001,
+    "text": "Same I have been busy with college too what are you doing now",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 74.98,
+    "end": 79.265,
+    "text": "I just finished my graduation what are you doing",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 79.93,
+    "end": 83.08500000000001,
+    "text": "I am doing homeopathy at a nearby college",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 84.26,
+    "end": 87.25500000000001,
+    "text": "That's nice How come you are on this train today",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 88.02,
+    "end": 92.095,
+    "text": "I am doing homeopathy at a nearby college",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 92.77,
+    "end": 96.47500000000001,
+    "text": "That's nice How come you are on this train today",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 96.99,
+    "end": 102.72500000000001,
+    "text": "My college is here so I travel every day by this train How come you are here today",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 103.29,
+    "end": 108.83500000000001,
+    "text": "We had our convocation today so everyone had to come and collect their degree",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 109.81,
+    "end": 115.52760869565218,
+    "text": "My college is here so I travel every day by this train How come you are here",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 115.52760869565218,
+    "end": 130.47756756756758,
+    "text": "today We had our convocation today so everyone had to come and collect their degree Oh congratulations Thank you I have been travelling by this train throughout my graduation",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 130.47756756756758,
+    "end": 143.935,
+    "text": "years and it is one of the best trains Oh congratulations Thank you I have been travelling by this train throughout my graduation years and it is one of the best trains",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 144.65,
+    "end": 150.315,
+    "text": "Yeah I know it is always empty and we always get a seat for ourselves",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 151.38,
+    "end": 156.165,
+    "text": "This is the exact reason I used to board this train all the time",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 156.93,
+    "end": 162.115,
+    "text": "Yeah I know it is always empty and we always get a seat for ourselves",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 162.99,
+    "end": 168.67760714285714,
+    "text": "This is the exact reason I used to board this train all the time After",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 168.67760714285714,
+    "end": 174.205,
+    "text": "being tired for the whole day it is a relief to board an empty train",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 174.9,
+    "end": 181.99668711656443,
+    "text": "I know that feeling hey what about your homeopathy when is your course coming to an end",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 181.99668711656443,
+    "end": 188.04500000000002,
+    "text": "After being tired for the whole day it is a relief to board an empty train",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 188.86,
+    "end": 196.01396713615026,
+    "text": "I know that feeling hey what about your homeopathy when is your course coming to an end Oh",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 196.01396713615026,
+    "end": 205.60500000000002,
+    "text": "it is going to take another year I also have to in turn compulsorily and only then I and other students will get a degree",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 206.57,
+    "end": 208.585,
+    "text": "One more year to go",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 209.79,
+    "end": 219.495,
+    "text": "Oh it is going to take another year I also have to in turn compulsorily and only then I and other students will get a degree",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 220.15,
+    "end": 222.025,
+    "text": "One more year to go",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 223.15,
+    "end": 225.095,
+    "text": "Yeah I hope it goes well",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 225.85,
+    "end": 228.465,
+    "text": "Don't worry it will go well",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 229.24,
+    "end": 231.645,
+    "text": "Yeah I hope it goes well",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 232.28,
+    "end": 235.79414141414142,
+    "text": "Don't worry it will go well I think the",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 235.79414141414142,
+    "end": 241.06535353535355,
+    "text": "train has reached it was good meeting you after a long time",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 241.06535353535355,
+    "end": 249.675,
+    "text": "Yeah it was nice to see you too Anyway we will meet soon till then all the best and take care bye",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 250.21,
+    "end": 255.38500000000002,
+    "text": "I think the train has reached It was good meeting you after a long time",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 256.27,
+    "end": 263.35499999999996,
+    "text": "Yeah it was nice to see you too Anyway we will meet soon till then all the best and take care bye",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 264.01,
+    "end": 268.9141111111111,
+    "text": "Yeah I'll see you soon",
+    "lang": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 268.9141111111111,
+    "end": 273.60499999999996,
+    "text": "You take care too Bye",
+    "lang": "en"
+  }
+]
