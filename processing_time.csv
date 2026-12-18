@@ -1,0 +1,5 @@
+model,split,clips,decode_seconds
+baseline whisper-small.en,validation,857,83.7
+baseline whisper-small.en,test,1019,106.0
+fine-tuned whisper-small.en,validation,857,93.4
+fine-tuned whisper-small.en,test,1019,108.5
