@@ -1,0 +1,84 @@
+{
+  "n_speakers": 4,
+  "window_s": 1.5,
+  "hop_s": 0.75,
+  "min_window_s": 1.0,
+  "vad_margin_db": 18,
+  "kmeans": {
+    "n_init": 10,
+    "random_state": 0
+  },
+  "test_mean": {
+    "agreement_single": 0.948,
+    "coverage_single": 0.889,
+    "end_to_end_single": 0.843,
+    "overlap_share": 0.149,
+    "overlap_agreement": 0.918
+  },
+  "per_meeting": {
+    "ES2004a": {
+      "turns": 231,
+      "agreement_single": 0.955,
+      "coverage_single": 0.883,
+      "end_to_end_single": 0.843,
+      "overlap_share": 0.211,
+      "overlap_agreement": 0.917
+    },
+    "ES2004b": {
+      "turns": 433,
+      "agreement_single": 0.981,
+      "coverage_single": 0.867,
+      "end_to_end_single": 0.851,
+      "overlap_share": 0.138,
+      "overlap_agreement": 0.981
+    },
+    "ES2004c": {
+      "turns": 458,
+      "agreement_single": 0.982,
+      "coverage_single": 0.862,
+      "end_to_end_single": 0.847,
+      "overlap_share": 0.147,
+      "overlap_agreement": 0.98
+    },
+    "ES2004d": {
+      "turns": 521,
+      "agreement_single": 0.955,
+      "coverage_single": 0.908,
+      "end_to_end_single": 0.867,
+      "overlap_share": 0.194,
+      "overlap_agreement": 0.904
+    },
+    "ES2014a": {
+      "turns": 272,
+      "agreement_single": 0.84,
+      "coverage_single": 0.882,
+      "end_to_end_single": 0.741,
+      "overlap_share": 0.088,
+      "overlap_agreement": 0.684
+    },
+    "ES2014b": {
+      "turns": 460,
+      "agreement_single": 0.967,
+      "coverage_single": 0.891,
+      "end_to_end_single": 0.862,
+      "overlap_share": 0.118,
+      "overlap_agreement": 0.97
+    },
+    "ES2014c": {
+      "turns": 462,
+      "agreement_single": 0.963,
+      "coverage_single": 0.9,
+      "end_to_end_single": 0.866,
+      "overlap_share": 0.156,
+      "overlap_agreement": 0.951
+    },
+    "ES2014d": {
+      "turns": 665,
+      "agreement_single": 0.94,
+      "coverage_single": 0.918,
+      "end_to_end_single": 0.864,
+      "overlap_share": 0.141,
+      "overlap_agreement": 0.956
+    }
+  }
+}
